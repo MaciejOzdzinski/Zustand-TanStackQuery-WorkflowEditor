@@ -25,11 +25,11 @@
   --border-default: rgba(0, 0, 0, 0.1);
   --border-strong: rgba(0, 0, 0, 0.16);
 
-  /* Accent – Matrix neon green */
-  --accent-primary: #00c234;
-  --accent-primary-hover: #00a82d;
-  --accent-soft: rgba(0, 194, 52, 0.1);
-  --accent-ring: rgba(0, 194, 52, 0.3);
+  /* Accent – dark tech green */
+  --accent-primary: #0d7a3f;
+  --accent-primary-hover: #096330;
+  --accent-soft: rgba(13, 122, 63, 0.10);
+  --accent-ring: rgba(13, 122, 63, 0.30);
 
   /* Semantic states */
   --state-success: #34c759;
@@ -44,8 +44,8 @@
   /* Node types */
   --node-trigger-bg: rgba(175, 82, 222, 0.08);
   --node-trigger-text: #8944ab;
-  --node-action-bg: rgba(0, 194, 52, 0.08);
-  --node-action-text: #00802b;
+  --node-action-bg: rgba(13, 122, 63, 0.08);
+  --node-action-text: #0d7a3f;
 
   /* Material */
   --material-blur: blur(40px) saturate(1.4);
@@ -91,11 +91,11 @@
     --border-default: rgba(255, 255, 255, 0.1);
     --border-strong: rgba(255, 255, 255, 0.16);
 
-    /* Accent – brighter Matrix green for dark */
-    --accent-primary: #00ff41;
-    --accent-primary-hover: #33ff66;
-    --accent-soft: rgba(0, 255, 65, 0.15);
-    --accent-ring: rgba(0, 255, 65, 0.35);
+    /* Accent – dark tech green (brighter for dark bg) */
+    --accent-primary: #10b461;
+    --accent-primary-hover: #0d9a52;
+    --accent-soft: rgba(16, 180, 97, 0.14);
+    --accent-ring: rgba(16, 180, 97, 0.32);
 
     --state-success: #30d158;
     --state-success-soft: rgba(48, 209, 88, 0.15);
@@ -108,8 +108,8 @@
 
     --node-trigger-bg: rgba(191, 90, 242, 0.14);
     --node-trigger-text: #bf5af2;
-    --node-action-bg: rgba(0, 255, 65, 0.12);
-    --node-action-text: #66ff88;
+    --node-action-bg: rgba(16, 180, 97, 0.12);
+    --node-action-text: #34d97c;
 
     --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.2);
     --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.3);
