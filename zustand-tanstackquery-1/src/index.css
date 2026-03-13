@@ -1,60 +1,60 @@
 /* ═══════════════════════════════════════════════════════
-   AI Workflow Builder · Apple HIG-aligned Design System
-   Semantic tokens · Light + Dark · Premium & Calm
+   AI Workflow Builder · Dark Green Matrix Tech Theme
+   Semantic tokens · Dark-first · Neon green accents
    ═══════════════════════════════════════════════════════ */
 
-/* ── LIGHT MODE (default) ──────────────────────────── */
+/* ── BASE (dark matrix) ────────────────────────────── */
 :root {
-  color-scheme: light dark;
+  color-scheme: dark;
 
-  /* Background layers */
-  --bg-app: #f5f5f7;
-  --bg-canvas: #eeeef0;
-  --bg-surface: rgba(255, 255, 255, 0.72);
-  --bg-elevated: rgba(255, 255, 255, 0.85);
-  --bg-overlay: rgba(255, 255, 255, 0.6);
-  --bg-inset: rgba(0, 0, 0, 0.03);
+  /* Background layers – deep blacks with green undertone */
+  --bg-app: #0a0e0a;
+  --bg-canvas: #0d120d;
+  --bg-surface: rgba(16, 26, 16, 0.78);
+  --bg-elevated: rgba(20, 34, 20, 0.82);
+  --bg-overlay: rgba(12, 22, 12, 0.65);
+  --bg-inset: rgba(0, 255, 65, 0.03);
 
-  /* Text hierarchy */
-  --text-primary: #1d1d1f;
-  --text-secondary: #6e6e73;
-  --text-tertiary: #aeaeb2;
+  /* Text hierarchy – green-tinted whites */
+  --text-primary: #d4e8d4;
+  --text-secondary: #7a9a7a;
+  --text-tertiary: #4a6a4a;
 
-  /* Borders */
-  --border-subtle: rgba(0, 0, 0, 0.06);
-  --border-default: rgba(0, 0, 0, 0.1);
-  --border-strong: rgba(0, 0, 0, 0.16);
+  /* Borders – subtle green glow */
+  --border-subtle: rgba(0, 255, 65, 0.08);
+  --border-default: rgba(0, 255, 65, 0.14);
+  --border-strong: rgba(0, 255, 65, 0.22);
 
-  /* Accent */
-  --accent-primary: #007aff;
-  --accent-primary-hover: #0066d6;
-  --accent-soft: rgba(0, 122, 255, 0.1);
-  --accent-ring: rgba(0, 122, 255, 0.3);
+  /* Accent – neon matrix green */
+  --accent-primary: #00ff41;
+  --accent-primary-hover: #33ff66;
+  --accent-soft: rgba(0, 255, 65, 0.12);
+  --accent-ring: rgba(0, 255, 65, 0.3);
 
   /* Semantic states */
-  --state-success: #34c759;
-  --state-success-soft: rgba(52, 199, 89, 0.1);
-  --state-warning: #ff9f0a;
-  --state-warning-soft: rgba(255, 159, 10, 0.1);
-  --state-error: #ff3b30;
-  --state-error-soft: rgba(255, 59, 48, 0.1);
-  --state-info: #007aff;
-  --state-info-soft: rgba(0, 122, 255, 0.1);
+  --state-success: #00ff41;
+  --state-success-soft: rgba(0, 255, 65, 0.12);
+  --state-warning: #ccff00;
+  --state-warning-soft: rgba(204, 255, 0, 0.1);
+  --state-error: #ff3333;
+  --state-error-soft: rgba(255, 51, 51, 0.12);
+  --state-info: #00ccaa;
+  --state-info-soft: rgba(0, 204, 170, 0.1);
 
   /* Node types */
-  --node-trigger-bg: rgba(175, 82, 222, 0.08);
-  --node-trigger-text: #8944ab;
-  --node-action-bg: rgba(0, 122, 255, 0.08);
-  --node-action-text: #0066d6;
+  --node-trigger-bg: rgba(0, 204, 170, 0.12);
+  --node-trigger-text: #00ccaa;
+  --node-action-bg: rgba(0, 255, 65, 0.1);
+  --node-action-text: #66ff88;
 
   /* Material */
   --material-blur: blur(40px) saturate(1.4);
   --material-blur-sm: blur(20px) saturate(1.2);
 
-  /* Shadows – soft, layered */
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
-  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.06);
-  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.08);
+  /* Shadows – dark with green glow */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.4), 0 0 12px rgba(0, 255, 65, 0.04);
+  --shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.5), 0 0 24px rgba(0, 255, 65, 0.06);
   --shadow-focus: 0 0 0 3px var(--accent-ring);
 
   /* Radii */
@@ -73,48 +73,7 @@
   --space-2xl: 24px;
 }
 
-/* ── DARK MODE ─────────────────────────────────────── */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg-app: #101012;
-    --bg-canvas: #19191c;
-    --bg-surface: rgba(44, 44, 48, 0.72);
-    --bg-elevated: rgba(58, 58, 62, 0.75);
-    --bg-overlay: rgba(44, 44, 48, 0.6);
-    --bg-inset: rgba(255, 255, 255, 0.03);
-
-    --text-primary: #f5f5f7;
-    --text-secondary: #98989d;
-    --text-tertiary: #636366;
-
-    --border-subtle: rgba(255, 255, 255, 0.06);
-    --border-default: rgba(255, 255, 255, 0.1);
-    --border-strong: rgba(255, 255, 255, 0.16);
-
-    --accent-primary: #0a84ff;
-    --accent-primary-hover: #409cff;
-    --accent-soft: rgba(10, 132, 255, 0.15);
-    --accent-ring: rgba(10, 132, 255, 0.35);
-
-    --state-success: #30d158;
-    --state-success-soft: rgba(48, 209, 88, 0.15);
-    --state-warning: #ffd60a;
-    --state-warning-soft: rgba(255, 214, 10, 0.12);
-    --state-error: #ff453a;
-    --state-error-soft: rgba(255, 69, 58, 0.15);
-    --state-info: #0a84ff;
-    --state-info-soft: rgba(10, 132, 255, 0.15);
-
-    --node-trigger-bg: rgba(191, 90, 242, 0.14);
-    --node-trigger-text: #bf5af2;
-    --node-action-bg: rgba(10, 132, 255, 0.14);
-    --node-action-text: #64b5f6;
-
-    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.2);
-    --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.3);
-    --shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.35);
-  }
-}
+/* ── Dark mode media query not needed — theme is always dark ── */
 
 /* ── RESET & BASE ──────────────────────────────────── */
 
@@ -132,8 +91,8 @@ body,
 
 body {
   font-family:
-    -apple-system, "SF Pro Display", "SF Pro Text",
-    system-ui, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    -apple-system, "SF Pro Display", "SF Pro Text", system-ui,
+    BlinkMacSystemFont, "Segoe UI", sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   color: var(--text-primary);
